@@ -20,7 +20,7 @@
    },
    "homepage": "https://github.com/jemoore/shadow-cljs-template#readme",
    "dependencies": {
-      "create-react-class": "^15.6.3",
+      "create-react-class": "^15.7.0",
       "onchange": "^6.1.0",
       "react": "^16.12.0",
       "react-dom": "^16.12.0",
